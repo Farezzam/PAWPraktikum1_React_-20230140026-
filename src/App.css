@@ -1,5 +1,7 @@
 .App {
   text-align: center;
+  margin-top: 50px;
+  font-family: 'Segoe UI', sans-serif;
 }
 
 .App-logo {
@@ -26,6 +28,13 @@
 
 .App-link {
   color: #61dafb;
+}
+
+input {
+  padding: 8px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
 }
 
 @keyframes App-logo-spin {
